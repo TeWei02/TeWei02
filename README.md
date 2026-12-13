@@ -2,8 +2,9 @@
 
 <img src="assets/banner.svg" alt="柯德瑋 Te-Wei Ko — 人工智慧 × 認知科學 × 互動設計" width="100%"/>
 
-軟硬整合開發者，摩登科技 Modern Tech 負責人，台南。
-把圖表與版面轉成摸得到的觸覺形狀，讓閱讀不只靠眼睛。
+<img src="https://readme-typing-svg.demolab.com?font=Noto+Sans+TC&weight=600&size=22&duration=2600&pause=900&color=6FD8E8&center=true&vCenter=true&width=760&lines=%E6%8A%8A%E5%9C%96%E8%A1%A8%E8%88%87%E7%89%88%E9%9D%A2%E8%AE%8A%E6%88%90%E6%91%B8%E5%BE%97%E5%88%B0%E7%9A%84%E5%BD%A2%E7%8B%80;%E8%AE%93%E9%96%B1%E8%AE%80%E4%B8%8D%E5%8F%AA%E9%9D%A0%E7%9C%BC%E7%9D%9B;AI+%C3%97+%E8%AA%8D%E7%9F%A5%E7%A7%91%E5%AD%B8+%C3%97+%E4%BA%92%E5%8B%95%E8%A8%AD%E8%A8%88" alt="把圖表與版面變成摸得到的形狀"/>
+
+**柯德瑋 Te-Wei Ko** · 軟硬整合開發者 · 摩登科技 Modern Tech 負責人 · 台南
 
 [![官網](https://img.shields.io/badge/摩登科技-官網-0d4f5e?style=for-the-badge)](https://modern-tech-4b4g0077-8886s-projects.vercel.app)
 [![Modern Reader](https://img.shields.io/badge/Modern%20Reader-modernreader.tech-6fd8e8?style=for-the-badge&logoColor=black)](https://modernreader.tech)
@@ -15,19 +16,21 @@
 
 [中文](README.md) · [English](README.en.md) · [個人網站](https://tewei02.github.io/)
 
-<img src="https://github-readme-stats.vercel.app/api?username=TeWei02&show_icons=true&theme=tokyonight&hide_border=true&card_width=495" alt="GitHub Stats" height="165"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=TeWei02&layout=compact&theme=tokyonight&hide_border=true&langs_count=6&card_width=445" alt="Top Languages" height="165"/>
-
-<img src="https://streak-stats.demolab.com/?user=TeWei02&theme=tokyonight&hide_border=true" alt="GitHub Streak" height="165"/>
-<img src="https://github-activity-graph.vercel.app/graph?username=TeWei02&theme=tokyo-night&hide_border=true&area=true" alt="Activity Graph" width="820"/>
-
 </div>
 
-## 示範 · Demo
+## 現在在做
+
+| | |
+| :--- | :--- |
+| **摩登科技 Modern Tech** | 2026 年 12 月 11 日於台南設立，獨資商號，目前一人運作。研究發展、資訊軟體、產品設計與電腦週邊製造。 |
+| **Modern Reader** | 獨立專案，與摩登科技為不同主體。視障觸覺閱讀裝置：把教材圖表與版面轉成可觸摸的形狀。公益定位，免費提供給受惠者，經費由補助、獎金與贊助支應。目前為壓電觸覺 PoC 階段，台架建置與量測驗證中，尚無營收。 |
+| **Project H.O.L.O. / ModernReader 軟體** | 語意感知與多感官閱讀研究：解構文本語意，重建為聽覺與感官回饋。與上方觸覺硬體同名但不同物，引用時請區分。 |
+
+研究主軸：情感運算、語意感知運算、認知節奏調適（Cognitive Rhythm Alignment）、無障礙互動設計。訓練歷程橫跨機械製圖、建築與室內設計、資訊工程，關切的問題始終是同一件事：體驗本身如何被運算與重建。
 
 <div align="center">
 
-<img src="assets/demo.svg" alt="示範 · Demo" width="820"/>
+<img src="assets/demo.svg" alt="Modern Reader 示範：圖表轉觸覺版面" width="820"/>
 
 </div>
 
@@ -39,41 +42,20 @@ flowchart LR
     D --> E[視障讀者觸摸理解]
 ```
 
-
-
----
-
-## 現在在做
-
-**摩登科技 Modern Tech**（2026 年 12 月 11 日於台南設立，獨資商號，目前一人運作）
-研究發展、資訊軟體、產品設計與電腦週邊製造。
-
-**Modern Reader**（獨立專案，與摩登科技為不同主體）
-視障觸覺閱讀裝置：把教材圖表與版面轉成可觸摸的形狀。公益定位，免費提供給受惠者，經費由補助、獎金與贊助支應。目前為壓電觸覺 PoC 階段，進行台架建置與量測驗證，尚無營收。
-
-**Project H.O.L.O. / ModernReader 軟體**
-語意感知與多感官閱讀研究：解構文本語意，重建為聽覺與感官回饋。此為軟體實作，與上方觸覺硬體專案同名但不同物，申請與引用時請區分。
-
-研究主軸：情感運算、語意感知運算、認知節奏調適（Cognitive Rhythm Alignment）、無障礙互動設計。訓練歷程橫跨機械製圖、建築與室內設計、資訊工程，關切的問題始終是同一件事：體驗本身如何被運算與重建。
-
----
-
 ## 精選專案
 
-| 專案 | 說明 | 技術 |
+| 專案 | 說明 | 線上試用 |
 | :--- | :--- | :--- |
-| [ModernReader](https://github.com/TeWei02/ModernReader) | Project H.O.L.O. 參考實作：Markdown 閱讀與內容管理、EPUB／TXT／MD 匯入、語音導讀、情緒標記與 AI 摘要，可安裝為離線 PWA | `Python` `TypeScript` `NLP` |
-| [sensory-shield](https://github.com/TeWei02/sensory-shield) | 無障礙優先的 Chrome 擴充功能：過濾感官與認知過載，含情境設定檔、術語詞彙表與內建 RAG 知識庫 | `JavaScript` `Manifest V3` `WCAG` |
-| [modern-tech-site](https://github.com/TeWei02/modern-tech-site) | 摩登科技 Modern Tech 官方網站 | `HTML` `CSS` |
-| [Exam-Study-Site](https://github.com/TeWei02/Exam-Study-Site) | 資料驅動的考古題學習站：111–115 五個學年度、五個科目，純靜態、可離線 | `HTML` `JavaScript` |
-| [application-package-generator](https://github.com/TeWei02/application-package-generator) | 書審資料包產生器：純本機、離線，盤點、歸類、缺件檢查與清單匯出 | `HTML` `隱私優先` |
-| [From-Signal-to-System](https://github.com/TeWei02/From-Signal-to-System) | ROS 2 專題：把機器人導航視為端到端通訊系統，感測融合、SLAM、costmap、A* 與 DWA 規劃、QoS 模擬，附 LaTeX 報告 | `ROS 2` `Python` |
-| [agent-commons](https://github.com/TeWei02/agent-commons) | 可自架的 AI 代理人經驗交換所：FastAPI + SQLite、原生前端、限流與 SSE 推播 | `FastAPI` `SQLite` |
-| [qbridge](https://github.com/TeWei02/qbridge) | 量子計算模擬器：C++ 核心做 state vector 與量子閘，Python 做 CLI 與視覺化 | `C++17` `Python` |
+| [ModernReader](https://github.com/TeWei02/ModernReader) | Project H.O.L.O. 參考實作：Markdown 閱讀與內容管理、EPUB／TXT／MD 匯入、語音導讀、情緒標記與 AI 摘要，離線 PWA | [modernreader.tech](https://modernreader.tech) |
+| [sensory-shield](https://github.com/TeWei02/sensory-shield) | 無障礙優先的 Chrome 擴充功能：過濾感官與認知過載，情境設定檔、術語詞彙表、內建 RAG 知識庫 | [試用](https://tewei02.github.io/sensory-shield/) |
+| [modern-tech-site](https://github.com/TeWei02/modern-tech-site) | 摩登科技 Modern Tech 官方網站 | [官網](https://modern-tech-4b4g0077-8886s-projects.vercel.app) |
+| [Exam-Study-Site](https://github.com/TeWei02/Exam-Study-Site) | 資料驅動的考古題學習站：111–115 五個學年度、五個科目，純靜態、可離線 | [試用](https://tewei02.github.io/Exam-Study-Site/) |
+| [application-package-generator](https://github.com/TeWei02/application-package-generator) | 書審資料包產生器：純本機、離線，盤點、歸類、缺件檢查與清單匯出 | [試用](https://tewei02.github.io/application-package-generator/) |
+| [From-Signal-to-System](https://github.com/TeWei02/From-Signal-to-System) | ROS 2 專題：機器人導航即端到端通訊系統，感測融合、SLAM、costmap、A* 與 DWA、QoS 模擬，附 LaTeX 報告 | — |
+| [agent-commons](https://github.com/TeWei02/agent-commons) | 可自架的 AI 代理人經驗交換所：FastAPI + SQLite、原生前端、限流與 SSE 推播 | — |
+| [qbridge](https://github.com/TeWei02/qbridge) | 量子計算模擬器：C++ 核心做 state vector 與量子閘，Python 做 CLI 與視覺化 | — |
 
 其餘公開倉庫涵蓋系統程式、網路封包分析、多執行緒排程模擬、河川水質監測、負碳平台與學習工具，見 [Repositories](https://github.com/TeWei02?tab=repositories)。
-
----
 
 ## 實測基準
 
@@ -84,17 +66,27 @@ flowchart LR
 | [前瞻距離掃描](https://tewei02.github.io/benchmarks/#ros-chart) | 機器人路徑追蹤對前瞻距離的回應（10 個距離 × 6 個情境） | 原本採用的 `Ld = 30` 不是好的工作點：報酬比實測最佳低 25%、追蹤偏差 2.3 倍 |
 | [管線階段成本](https://tewei02.github.io/benchmarks/#pkt-chart) | 封包分析管線在 200–20,000 個封包下各階段耗時 | 載入吃掉 81% 時間，解析後所有階段合計不到 0.07 秒 |
 
----
-
 ## 技術
 
-- **語言**：Python、C++17、TypeScript、JavaScript
+<div align="center">
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B17-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![ROS 2](https://img.shields.io/badge/ROS_2-22314E?style=flat-square&logo=ros&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+
+</div>
+
 - **AI 與研究**：NLP 與語意建模、情感運算、強化學習、PyTorch
 - **系統與後端**：ROS 2、Linux、Docker、GitHub Actions、FastAPI、Flask、SQLite
 - **前端與設計**：React、Next.js、PWA、WCAG 無障礙設計、互動設計
 - **硬體**：壓電致動與驅動電路（DRV2700／DRV2667）、感測器整合、軟硬整合原型
-
----
 
 ## 學經歷
 
@@ -104,11 +96,7 @@ flowchart LR
 | TAICA 台灣人工智慧大學聯盟 | AI 衛星課程「機器導航與探索」 |
 | 國立臺南高工 | 機械製圖科 |
 
-學習歷程另跨建築與室內設計、資訊工程領域自學進修。
-
-榮譽：南臺文學獎短篇小說組佳作、海峽兩岸創業大賽決賽入圍、Young 飛全球行動。
-
----
+學習歷程另跨建築與室內設計、資訊工程領域自學進修。榮譽：南臺文學獎短篇小說組佳作、海峽兩岸創業大賽決賽入圍、Young 飛全球行動。
 
 ## 合作
 
@@ -116,17 +104,13 @@ flowchart LR
 
 來信：[tewei.ko0418@gmail.com](mailto:tewei.ko0418@gmail.com)
 
----
-
-
-
-
 <div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=TeWei02&show_icons=true&theme=tokyonight&hide_border=true&card_width=495" alt="GitHub Stats" height="165"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=TeWei02&layout=compact&theme=tokyonight&hide_border=true&langs_count=6&card_width=445" alt="Top Languages" height="165"/>
 
 <img src="https://raw.githubusercontent.com/TeWei02/TeWei02/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake" width="820"/>
 
-</div>
-
-<div align="center">
 <sub>Built with curiosity. Driven by wonder. 本頁內容採 MIT License。</sub>
+
 </div>
