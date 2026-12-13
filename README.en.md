@@ -120,6 +120,13 @@ Contact: [tewei.ko0418@gmail.com](mailto:tewei.ko0418@gmail.com)
 
 
 
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/TeWei02/TeWei02/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake" width="820"/>
+
+</div>
+
 <div align="center">
 <sub>Built with curiosity. Driven by wonder. This page is MIT licensed.</sub>
 </div>

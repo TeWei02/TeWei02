@@ -120,6 +120,13 @@ flowchart LR
 
 
 
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/TeWei02/TeWei02/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake" width="820"/>
+
+</div>
+
 <div align="center">
 <sub>Built with curiosity. Driven by wonder. 本頁內容採 MIT License。</sub>
 </div>
