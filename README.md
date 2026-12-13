@@ -106,10 +106,7 @@ flowchart LR
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=TeWei02&show_icons=true&theme=tokyonight&hide_border=true&card_width=495" alt="GitHub Stats" height="165"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=TeWei02&layout=compact&theme=tokyonight&hide_border=true&langs_count=6&card_width=445" alt="Top Languages" height="165"/>
 
-<img src="https://raw.githubusercontent.com/TeWei02/TeWei02/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake" width="820"/>
 
 <sub>Built with curiosity. Driven by wonder. 本頁內容採 MIT License。</sub>
 
