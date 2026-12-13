@@ -18,7 +18,28 @@ Turning charts and layouts into shapes you can touch, so reading does not depend
 <img src="https://github-readme-stats.vercel.app/api?username=TeWei02&show_icons=true&theme=tokyonight&hide_border=true&card_width=495" alt="GitHub Stats" height="165"/>
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=TeWei02&layout=compact&theme=tokyonight&hide_border=true&langs_count=6&card_width=445" alt="Top Languages" height="165"/>
 
+<img src="https://streak-stats.demolab.com/?user=TeWei02&theme=tokyonight&hide_border=true" alt="GitHub Streak" height="165"/>
+<img src="https://github-activity-graph.vercel.app/graph?username=TeWei02&theme=tokyo-night&hide_border=true&area=true" alt="Activity Graph" width="820"/>
+
 </div>
+
+## Demo
+
+<div align="center">
+
+<img src="assets/demo.svg" alt="Demo" width="820"/>
+
+</div>
+
+```mermaid
+flowchart LR
+    A[Charts and layouts] --> B[Semantic parsing]
+    B --> C[Tactile layout]
+    C --> D[Piezoelectric tactile output]
+    D --> E[Read by touch]
+```
+
+
 
 ---
 
@@ -96,6 +117,8 @@ Alongside research, I take on software development and programming instruction: 
 Contact: [tewei.ko0418@gmail.com](mailto:tewei.ko0418@gmail.com)
 
 ---
+
+
 
 <div align="center">
 <sub>Built with curiosity. Driven by wonder. This page is MIT licensed.</sub>
