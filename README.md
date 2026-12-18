@@ -23,7 +23,7 @@
 | | |
 | :--- | :--- |
 | **摩登科技 Modern Tech** | 2026 年 12 月 11 日於台南設立，獨資商號，目前一人運作。研究發展、資訊軟體、產品設計與電腦週邊製造。 |
-| **Modern Reader** | 獨立專案，與摩登科技為不同主體。視障觸覺閱讀裝置：把教材圖表與版面轉成可觸摸的形狀。公益定位，免費提供給受惠者，經費由補助、獎金與贊助支應。目前為壓電觸覺 PoC 階段，台架建置與量測驗證中，尚無營收。 |
+| **Modern Reader** | 摩登科技公司產品。視覺以外的閱讀介面：可編程物質觸覺呈現：把教材圖表與版面轉成可觸摸的形狀。公益版免費提供視障使用者與特教學校，市售版支撐公益。目前為壓電觸覺 PoC 階段，台架建置與量測驗證中，尚無營收。 |
 | **Project H.O.L.O. / ModernReader 軟體** | 語意感知與多感官閱讀研究：解構文本語意，重建為聽覺與感官回饋。與上方觸覺硬體同名但不同物，引用時請區分。 |
 
 研究主軸：情感運算、語意感知運算、認知節奏調適（Cognitive Rhythm Alignment）、無障礙互動設計。訓練歷程橫跨機械製圖、建築與室內設計、資訊工程，關切的問題始終是同一件事：體驗本身如何被運算與重建。
@@ -56,6 +56,25 @@ flowchart LR
 | [qbridge](https://github.com/TeWei02/qbridge) | 量子計算模擬器：C++ 核心做 state vector 與量子閘，Python 做 CLI 與視覺化 | — |
 
 其餘公開倉庫涵蓋系統程式、網路封包分析、多執行緒排程模擬、河川水質監測、負碳平台與學習工具，見 [Repositories](https://github.com/TeWei02?tab=repositories)。
+
+## 論文與預印本 · Papers & Preprints
+
+五篇研究論文已於 Figshare 公開發布（預印本，**非同行評審**；模擬與實測在文中分開標明，AI 輔助已揭露）。作者 Te-Wei Ko，Modern Tech, Tainan, Taiwan。ORCID [0009-0003-1348-3558](https://orcid.org/0009-0003-1348-3558)。
+
+| 論文 | DOI |
+| :--- | :--- |
+| Universal Compilation: A Unified Framework for Cross-Species Signal Translation via a Programmable Matter Interface | [10.6084/m9.figshare.35387482](https://doi.org/10.6084/m9.figshare.35387482) |
+| A Programmable Matter Tactile Interface: Piezoelectric Array Shape Rendering for Non-Visual Reading | [10.6084/m9.figshare.35387794](https://doi.org/10.6084/m9.figshare.35387794) |
+| Tactile Chart Reading: An Information-Theoretic Model of Chart Comprehension on Refreshable Tactile Displays | [10.6084/m9.figshare.35387863](https://doi.org/10.6084/m9.figshare.35387863) |
+| Energy Extraction from a Discrete Time Crystal: A Floquet Model and Its Efficiency Limits | [10.6084/m9.figshare.35387914](https://doi.org/10.6084/m9.figshare.35387914) |
+| Can a Photon That Never Arrives Change a Molecule? A Null-Test Bench for Counterfactual Photochemistry | [10.6084/m9.figshare.35387968](https://doi.org/10.6084/m9.figshare.35387968) |
+
+### 純軟體實測（2026-12-18，真跑數字）
+
+- **萬物編譯**：Sharma et al. 2024 抹香鯨 coda 真實數據 8,719 筆，前六類 6,648 筆，kNN 分類準確率 **0.980**（balanced acc 0.927）、最近質心 0.808。分類準不證明語意翻譯，跨物種語意對齊仍缺配對真值。
+- **觸覺圖表**：Open-Meteo ERA5 台南 2025 全年逐時氣象 n=8,760，96×40 呈現日均溫 R² **0.960**；二階高度（binary pin）R² 全為負、不可用，多階高度是必要條件。論文模擬值偏樂觀，已據實對照。
+- **效能**：觸覺一幀 96×40 中位 **0.265 ms**（VM 實測），遠低於模擬致動刷新週期 11.5 ms，瓶頸在硬體不在軟體。手機/MCU 實機延遲未量。
+- 硬體五項指標（行程位移、刷新率、致動電壓、循環耐久、圖表理解提升）仍未量測，產品仍為 PoC。
 
 ## 實測基準
 
