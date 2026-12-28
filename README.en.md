@@ -23,14 +23,16 @@
 | | |
 | :--- | :--- |
 | **Modern Tech** | Founded 11 December 2026 in Tainan, sole proprietorship, currently one person. R&D, software, product design, and computer peripheral manufacturing. |
-| **Modern Reader** | A separate project, distinct from Modern Tech. A tactile reading device for blind readers: textbook charts and layouts become shapes you can touch. Public-good positioning, free for beneficiaries, funded by grants, prizes, and sponsorship. Currently a piezoelectric tactile PoC in bench build and measurement, no revenue yet. |
+| **Modern Reader** | A Modern Tech product in early concept / PoC: exploring textbook charts and layouts as shapes you could touch. **No finished hardware, not launched, not for sale, no users, no revenue**; the bench has not been assembled or measured. PZT / piezoelectric thin-film direct drive has been stopped; a mechanical pin module is now being evaluated. A public-good + commercial dual track is planned (future free version for blind readers and special-education schools, supported by a future commercial version); neither is available yet. Software results, fully disclosed: daily-mean temperature R²=0.960, RMSE 0.92°C; hourly temperature R²=0.722, RMSE 2.78°C; coda shape encoding balanced acc=0.734 (shape distinguishability only, not semantic translation); simulations are not measurements. |
 | **Project H.O.L.O. / ModernReader software** | Semantic sensing and multisensory reading research: deconstructing text semantics and rebuilding them as auditory and sensory feedback. Same name as the tactile hardware, different thing; please distinguish when citing. |
 
 Research threads: affective computing, semantic sensing, Cognitive Rhythm Alignment, accessible interaction design. Training across mechanical drafting, architecture and interior design, and computer science; the question stays the same: how can experience itself be computed and rebuilt?
 
 <div align="center">
 
-<img src="assets/demo.svg" alt="Modern Reader demo: chart to tactile layout" width="820"/>
+<img src="assets/demo.svg" alt="Modern Reader concept illustration (not a finished device or photo): chart to tactile layout" width="820"/>
+
+<sub>Concept illustration only, not a finished device or photo; Modern Reader is not launched and not for sale.</sub>
 
 </div>
 
@@ -38,13 +40,13 @@ Research threads: affective computing, semantic sensing, Cognitive Rhythm Alignm
 flowchart LR
     A[Charts and layouts] --> B[Semantic parsing]
     B --> C[Tactile layout]
-    C --> D[Piezoelectric output]
+    C --> D[Mechanical pin output (planned)]
     D --> E[Blind reader reads by touch]
 ```
 
 ## Featured projects
 
-| Project | What it is | Live demo |
+| Project | What it is | Software page (not hardware for sale) |
 | :--- | :--- | :--- |
 | [ModernReader](https://github.com/TeWei02/ModernReader) | Project H.O.L.O. reference implementation: Markdown reading and content management, EPUB/TXT/MD import, text-to-speech, emotion tagging, AI summaries, offline PWA | [modernreader.tech](https://modernreader.tech) |
 | [sensory-shield](https://github.com/TeWei02/sensory-shield) | Accessibility-first Chrome extension filtering sensory and cognitive overload, with context profiles, a terminology glossary, and a built-in RAG knowledge base | [Try it](https://tewei02.github.io/sensory-shield/) |
@@ -86,7 +88,7 @@ Numbers are measured and published by the projects themselves, including results
 - **AI and research**: NLP and semantic modeling, affective computing, reinforcement learning, PyTorch
 - **Systems and backend**: ROS 2, Linux, Docker, GitHub Actions, FastAPI, Flask, SQLite
 - **Frontend and design**: React, Next.js, PWA, WCAG accessibility, interaction design
-- **Hardware**: piezoelectric actuation and driver circuits (DRV2700/DRV2667), sensor integration, software-hardware prototypes
+- **Hardware**: mechanical pin module evaluation (PZT / piezoelectric thin-film direct drive stopped), sensor integration, software-hardware prototypes
 
 ## Background
 
